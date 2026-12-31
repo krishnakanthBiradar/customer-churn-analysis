@@ -7,7 +7,7 @@ A telecom company is losing customers. Why, and what can be done?
 MySQL, Power BI (DAX)
 
 ## Dataset
-Telco Customer Churn (Kaggle), 7,043 customers
+[Telco Customer Churn (Kaggle)](https://www.kaggle.com/datasets/blastchar/telco-customer-churn), 7,043 customers
 
 ## Key Findings
 - Churn rate: 26.54%, with $139K monthly revenue lost
